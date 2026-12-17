@@ -5,8 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kerem Yıldız</title>
+
+    <style>
+        /* CSS kodları */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            line-height: 1.6;
+        }
+
+        h1, h2 {
+            color: #333;
+        }
+
+        [contenteditable="true"] {
+            outline: none;
+        }
+
+        [contenteditable="true"]:focus {
+            background-color: #ffffcc;
+        }
+    </style>
 </head>
 <body>
+
+    <!-- HTML kodları -->
 
     <h1 contenteditable="true">Kerem Yıldız</h1>
 
@@ -56,6 +79,23 @@
     <footer>
         <p contenteditable="true">© 2026 Kerem Yıldız</p>
     </footer>
+
+    <script>
+        // JavaScript kodları
+
+        console.log("Kerem Yıldız'ın kişisel web sitesi!");
+
+        // Sayfadaki düzenlenebilir alanları seç
+        const editableElements = document.querySelectorAll(
+            '[contenteditable="true"]'
+        );
+
+        editableElements.forEach(element => {
+            element.addEventListener("input", function() {
+                console.log("İçerik değiştirildi.");
+            });
+        });
+    </script>
 
 </body>
 </html>
